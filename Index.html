@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- ==================== Tambahan Meta Tags SEO & Branding ==================== -->
+    <title>Heri Ilham Al'Viansyah | Frontend Software Engineer</title>
+    <meta name="description" content="Portfolio dan Blog resmi Heri Ilham Al'Viansyah, seorang Frontend Software Engineer yang berfokus pada pengembangan antarmuka presisi, performa optimal, dan ekosistem Android Custom ROM.">
+    <meta name="keywords" content="Heri Ilham Al'Viansyah, Heri Ilham, Frontend Developer, Software Engineer, Custom ROM 2026, Android Developer, Web Developer Indonesia">
+    <meta name="author" content="Heri Ilham Al'Viansyah">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph / Facebook (Untuk Optimalisasi Share Link) -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://nama-domain-kamu.com/">
+    <meta property="og:title" content="Heri Ilham Al'Viansyah | Frontend Software Engineer">
+    <meta property="og:description" content="Portfolio dan Blog resmi Heri Ilham Al'Viansyah. Fokus pada antarmuka presisi dan optimasi sistem.">
+    <meta property="og:image" content="https://nama-domain-kamu.com/pfp.jpg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="Heri Ilham Al'Viansyah | Frontend Software Engineer">
+    <meta property="twitter:description" content="Portfolio dan Blog resmi Heri Ilham Al'Viansyah. Fokus pada antarmuka presisi dan optimasi sistem.">
+    <!-- =========================================================================== -->
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        monoDark: '#0a0a0a',      
+                        monoLight: '#fcfcfc',     
+                        borderDark: '#1f1f1f',
+                        borderLight: '#e5e5e5'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Animasi Transisi Halus & Global */
+        *, *::before, *::after {
+            transition: background-color 0.6s cubic-bezier(0.25, 1, 0.5, 1), 
+                        border-color 0.6s cubic-bezier(0.25, 1, 0.5, 1), 
+                        color 0.4s ease,
+                        transform 0.5s cubic-bezier(0.25, 1, 0.5, 1),
+                        opacity 0.4s ease;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        /* Efek Fade In Halus saat Halaman Pertama Dimuat */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in {
+            animation: fadeIn 0.8s cubic-bezier(0.25, 1, 0.5, 1) forwards;
+        }
+    </style>
+</head>
+<body class="bg-monoDark text-neutral-200 font-sans min-h-screen dark:bg-monoDark dark:text-neutral-200 bg-monoLight text-neutral-800 antialiased pt-28 sm:pt-32">
+
+    <!-- FLOATING PILL NAVBAR (Responsive & Micro-Interactions) -->
+    <div class="fixed top-4 sm:top-6 left-0 right-0 z-50 flex justify-center px-4">
+        <nav class="relative flex items-center bg-opacity-75 dark:bg-neutral-900/80 bg-white/80 backdrop-blur-lg border border-borderLight dark:border-borderDark rounded-full p-1 sm:p-1.5 shadow-md max-w-full overflow-x-auto no-scrollbar">
+            
+            <!-- Elemen Indikator Melayang (Sliding Pill Effect) -->
+            <div id="nav-indicator" class="absolute bg-neutral-100 dark:bg-neutral-800 rounded-full transition-all duration-300 ease-out opacity-0 pointer-events-none z-0"></div>
+
+            <!-- Main Menu Items -->
+            <div class="flex items-center">
+                <a href="#" class="nav-item relative z-10 px-2.5 sm:px-4 py-1.5 text-[11px] sm:text-xs font-medium tracking-wide text-neutral-500 dark:text-neutral-400 hover:text-neutral-900 dark:hover:text-white transition-colors duration-200 whitespace-nowrap">
+                    Home
+                </a>
+                <a href="#about" class="nav-item relative z-10 px-2.5 sm:px-4 py-1.5 text-[11px] sm:text-xs font-medium tracking-wide text-neutral-500 dark:text-neutral-400 hover:text-neutral-900 dark:hover:text-white transition-colors duration-200 whitespace-nowrap">
+                    About Me
+                </a>
+            </div>
+            
+            <!-- Garis Pembatas Vertikal 1 -->
+            <div class="h-4 w-[1px] bg-neutral-200 dark:bg-neutral-800 mx-1 sm:mx-2 shrink-0"></div>
+
+            <!-- Social Media Icons -->
+            <div class="flex items-center">
+                <!-- Instagram -->
+                <a href="https://instagram.com/p4ppaya" target="_blank" rel="noopener noreferrer" class="nav-item relative z-10 p-1.5 sm:p-2 text-neutral-500 dark:text-neutral-400 hover:text-neutral-900 dark:hover:text-white transition-colors duration-200 rounded-full shrink-0" aria-label="Instagram">
+                    <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                    </svg>
+                </a>
+                <!-- TikTok -->
+                <a href="https://tiktok.com/@pisangkeju28" target="_blank" rel="noopener noreferrer" class="nav-item relative z-10 p-1.5 sm:p-2 text-neutral-500 dark:text-neutral-400 hover:text-neutral-900 dark:hover:text-white transition-colors duration-200 rounded-full shrink-0" aria-label="TikTok">
+                    <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"></path>
+                    </svg>
+                </a>
+                <!-- Telegram -->
+                <a href="https://t.me/kuroya14" target="_blank" rel="noopener noreferrer" class="nav-item relative z-10 p-1.5 sm:p-2 text-neutral-500 dark:text-neutral-400 hover:text-neutral-900 dark:hover:text-white transition-colors duration-200 rounded-full shrink-0" aria-label="Telegram">
+                    <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path d="M21.5 2L2 11.5l6.7 2.4 1.8 5.6 3.5-3.6 5.3 3.9z"></path>
+                        <path d="M8.7 13.9l7.3-7"></path>
+                    </svg>
+                </a>
+            </div>
+
+            <!-- Garis Pembatas Vertikal 2 -->
+            <div class="h-4 w-[1px] bg-neutral-200 dark:bg-neutral-800 mx-1 sm:mx-2 shrink-0"></div>
+
+            <!-- Toggle Dark Mode Button -->
+            <button id="theme-toggle" class="relative z-10 p-1.5 rounded-full text-neutral-400 dark:text-neutral-500 hover:text-neutral-900 dark:hover:text-white transition-colors shrink-0" aria-label="Toggle Theme">
+                <svg id="theme-toggle-sun" class="w-3.5 h-3.5 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                </svg>
+                <svg id="theme-toggle-moon" class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                </svg>
+            </button>
+        </nav>
+    </div>
+
+    <!-- HERO PROFILE SECTION (Dinamis & Terpusat) -->
+    <header id="about" class="max-w-2xl mx-auto px-6 pt-8 pb-12 text-center flex flex-col items-center animate-fade-in">
+        <!-- Profile Image Container -->
+        <div class="relative w-24 h-24 sm:w-28 sm:h-28 mb-6 group cursor-pointer">
+            <!-- Ripple Effect saat di-hover -->
+            <div class="absolute inset-0 rounded-full border border-neutral-400 dark:border-neutral-600 scale-105 group-hover:scale-125 group-hover:opacity-0 transition-all duration-700 ease-out"></div>
+            <div class="absolute inset-0 rounded-full border border-neutral-400 dark:border-neutral-600 scale-105 group-hover:scale-110 transition-transform duration-500"></div>
+            <img 
+                src="pfp.jpg" 
+                alt="Profile Picture" 
+                class="w-full h-full object-cover rounded-full grayscale group-hover:grayscale-0 border-2 border-monoDark dark:border-monoDark border-monoLight transition-all duration-500"
+            />
+        </div>
+
+        <!-- Nama & Title -->
+        <h1 class="text-xl sm:text-2xl md:text-3xl font-bold tracking-tight text-neutral-900 dark:text-white mb-2">
+            Heri Ilham Al'Viansyah
+        </h1>
+        <p class="text-[10px] sm:text-xs font-mono tracking-widest text-neutral-500 uppercase mb-4">
+            Software Engineer / Frontend
+        </p>
+        
+        <!-- Bio Deskripsi -->
+        <p class="text-neutral-500 dark:text-neutral-400 text-xs sm:text-sm leading-relaxed max-w-lg">
+            Berfokus pada pengembangan arsitektur yang andal dan antarmuka frontend yang presisi. Berpengalaman mengubah kompleksitas baris kode menjadi sistem digital yang efisien dan siap pakai.
+        </p>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="max-w-2xl mx-auto px-6 pb-24 sm:pb-32">
+        <!-- Section: Artikel -->
+        <div class="border-t border-borderDark dark:border-borderDark border-borderLight pt-10">
+            <div class="flex justify-between items-center mb-8">
+                <h2 class="text-[10px] sm:text-xs font-bold uppercase tracking-widest text-neutral-400">
+                    Selected Articles
+                </h2>
+                <span class="text-[10px] sm:text-xs font-mono text-neutral-400">2026</span>
+            </div>
+
+            <!-- List Artikel Dinamis -->
+            <div class="space-y-10 sm:space-y-12">
+                <!-- Artikel 1 -->
+                <article class="group relative flex flex-col gap-1 cursor-pointer">
+                    <span class="text-[9px] sm:text-[10px] font-mono text-neutral-500 uppercase tracking-wider">01 // Engineering</span>
+                    <h3 class="text-sm sm:text-base font-semibold text-neutral-900 dark:text-neutral-100 group-hover:translate-x-1 group-hover:text-neutral-500 dark:group-hover:text-neutral-400 transition-all duration-300">
+                        <a href="#" class="after:absolute after:inset-0">
+                            Merancang RESTful API Skala Besar dengan Pendekatan Clean Architecture
+                        </a>
+                    </h3>
+                    <p class="text-neutral-500 dark:text-neutral-400 text-[11px] sm:text-xs leading-relaxed max-w-xl">
+                        Bagaimana memisahkan layer bisnis, data, dan transport untuk menjaga kode tetap modular, mudah diuji (*testable*), serta mudah dirawat dalam jangka panjang.
+                    </p>
+                </article>
+
+                <!-- Artikel 2 -->
+                <article class="group relative flex flex-col gap-1 cursor-pointer">
+                    <span class="text-[9px] sm:text-[10px] font-mono text-neutral-500 uppercase tracking-wider">02 // Interface</span>
+                    <h3 class="text-sm sm:text-base font-semibold text-neutral-900 dark:text-neutral-100 group-hover:translate-x-1 group-hover:text-neutral-500 dark:group-hover:text-neutral-400 transition-all duration-300">
+                        <a href="#" class="after:absolute after:inset-0">
+                            Optimalisasi Core Web Vitals pada Single Page Application (SPA)
+                        </a>
+                    </h3>
+                    <p class="text-neutral-500 dark:text-neutral-400 text-[11px] sm:text-xs leading-relaxed max-w-xl">
+                        Strategi di sisi frontend mulai dari code-splitting, lazy loading komponen kritis, hingga teknik pre-rendering guna memangkas tumpukan waktu muat halaman.
+                    </p>
+                </article>
+
+                <!-- Artikel 3 (Perbaikan: Menambahkan tag penutup </article> yang hilang) -->
+                <article class="group relative flex flex-col gap-1 cursor-pointer">
+                    <span class="text-[9px] sm:text-[10px] font-mono text-neutral-500 uppercase tracking-wider">03 // DevOps</span>
+                    <h3 class="text-sm sm:text-base font-semibold text-neutral-900 dark:text-neutral-100 group-hover:translate-x-1 group-hover:text-neutral-500 dark:group-hover:text-neutral-400 transition-all duration-300">
+                        <a href="#" class="after:absolute after:inset-0">
+                            Sebuah komunitas Custom rom pada Tahun 2026
+                        </a>
+                    </h3>
+                    <p class="text-neutral-500 dark:text-neutral-400 text-[11px] sm:text-xs leading-relaxed max-w-xl">
+                        Sebuah Komunitas Cusrom di sebuah grup Telegram yang berada dimana-mana mengembangkan rom berbasis AOSP / LineageOS untuk berbagai perangkat Android dengan berbagai macam fitur yang menarik dan unik.
+                    </p>
+                </article>
+            </div>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="border-t border-borderDark dark:border-borderDark border-borderLight py-8 text-center text-[9px] sm:text-[10px] font-mono text-neutral-500 tracking-wider px-4">
+        <p>&copy; 2026 Heri Ilham Al'Viansyah. IMPLEMENTED WITH COHESION AND PRECISION.</p>
+    </footer>
+
+    <!-- JAVASCRIPT FOR TOGGLE, TRANSITION & SLIDING INTERACTION -->
+    <script>
+        const themeToggleBtn = document.getElementById('theme-toggle');
+        const sunIcon = document.getElementById('theme-toggle-sun');
+        const moonIcon = document.getElementById('theme-toggle-moon');
+        const htmlElement = document.documentElement;
+
+        // 1. LOGIKA INTERAKSI HOVER PILL NAVIGATION (Dinamis Sesuai Ukuran Layar)
+        const navItems = document.querySelectorAll('.nav-item');
+        const indicator = document.getElementById('nav-indicator');
+
+        function setIndicator(el) {
+            const { offsetLeft, offsetWidth, offsetHeight, offsetTop } = el;
+            indicator.style.left = `${offsetLeft}px`;
+            indicator.style.top = `${offsetTop}px`;
+            indicator.style.width = `${offsetWidth}px`;
+            indicator.style.height = `${offsetHeight}px`;
+            indicator.style.opacity = '1';
+        }
+
+        navItems.forEach(item => {
+            item.addEventListener('mouseenter', (e) => setIndicator(e.target));
+            item.addEventListener('touchstart', (e) => setIndicator(e.target));
+        });
+
+        document.querySelector('nav').addEventListener('mouseleave', () => {
+            indicator.style.opacity = '0';
+        });
+
+        // 2. LOGIKA DARK / LIGHT MODE
+        function updateUI(isDark) {
+            if (isDark) {
+                sunIcon.classList.remove('hidden');
+                moonIcon.classList.add('hidden');
+            } else {
+                sunIcon.classList.add('hidden');
+                moonIcon.classList.remove('hidden');
+            }
+        }
+
+        updateUI(htmlElement.classList.contains('dark'));
+
+        themeToggleBtn.addEventListener('click', () => {
+            htmlElement.classList.toggle('dark');
+            updateUI(htmlElement.classList.contains('dark'));
+        });
+    </script>
+</body>
+</html>
